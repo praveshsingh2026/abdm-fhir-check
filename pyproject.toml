@@ -1,0 +1,51 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abdm-fhir-check"
+version = "0.1.0"
+description = "Zero-dependency validator and CLI for Indian ABDM (ABHA numbers, ABHA addresses, M1/M2/M3 webhooks) and HL7 FHIR R4 bundles."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [
+  { name = "Pravesh Singh", email = "hello@praveshsingh.com" },
+]
+keywords = [
+  "abdm",
+  "abha",
+  "fhir",
+  "fhir-r4",
+  "hl7",
+  "healthcare",
+  "healthtech",
+  "india",
+  "validator",
+]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Intended Audience :: Developers",
+  "Intended Audience :: Healthcare Industry",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.9",
+  "Programming Language :: Python :: 3.10",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+  "Topic :: Software Development :: Libraries :: Python Modules",
+]
+dependencies = []
+
+[project.scripts]
+abdm-fhir-check = "abdm_fhir_check.cli:main"
+
+[project.urls]
+Homepage = "https://praveshsingh.com/abdm-integration-consultant.html"
+Documentation = "https://praveshsingh.com/writing/abdm-integration-developer-guide.html"
+Repository = "https://github.com/praveshsingh2026/abdm-fhir-check"
+Issues = "https://github.com/praveshsingh2026/abdm-fhir-check/issues"
+Company = "https://softedgetechnology.com/"
+
+[tool.setuptools.packages.find]
+where = ["src"]
